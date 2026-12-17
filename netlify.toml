@@ -1,0 +1,8 @@
+# Wan2.1 is a GPU-based PyTorch project and cannot run on Netlify's build
+# image. Building from the `site/` base directory keeps Netlify from installing
+# the root requirements.txt (torch, flash_attn, ...), and deploys a static
+# project page instead.
+[build]
+  base = "site"
+  publish = "public"
+  command = ""
